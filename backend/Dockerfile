@@ -1,7 +1,7 @@
 # Pinned so Dependabot's docker updates bump uv along with the base image.
 FROM ghcr.io/astral-sh/uv:0.13.15 AS uv
 
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 COPY --from=uv /uv /bin/uv
 
